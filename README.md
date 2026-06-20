@@ -9,11 +9,11 @@
 ## Experience
 
 **Founder & Product Builder · [CareerEz](https://careerez.in) · Jan 2025 – Present · Bangalore**
-- Built and shipped careerez.in solo — career-intent platform on Next.js + Supabase + Vercel serving Class 8–12 students across India
+- Built and shipped careerez.in — career-intent platform on Next.js + Supabase + Vercel serving Class 8–12 students across India
 - Designed adaptive AI assessment flow integrating Gemini API to match students to careers before recommending colleges
 - Developed B2B freemium revenue model: colleges get free mini-profiles, pay for full profiles and intent-verified student leads
 - Cold-emailed NSDC proposing CareerEz as a Skill India Digital Hub (SIDH) student engagement channel
-- Registered domain, set up Zoho Mail, verified Google Search Console, generated sitemap — all infrastructure handled solo
+- Registered domain, set up Zoho Mail, verified Google Search Console, generated sitemap — all infrastructure handled 
 - Onboarding first interns; advisory relationship with IIT-alumnus mentor
 
 **Freelance Web Developer · KOD · 2025 · Bangalore**
