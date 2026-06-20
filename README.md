@@ -31,7 +31,7 @@
 
 ## Education
 
-**Bachelor of Computer Applications (BCA) · Bangalore · 2023 – 2026**
+**Bachelor of Computer Applications (BCA) · Bangalore · 2024 – 2027**
 - Coursework: Data Structures, DBMS, Web Technologies, Software Engineering
 - Parallel self-study: Next.js, Supabase, Vercel deployment, REST APIs, prompt engineering
 
